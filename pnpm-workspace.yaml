@@ -1,0 +1,10 @@
+minimumReleaseAgeExcludePrune: true
+trustPolicy: no-downgrade
+shellEmulator: true
+
+# Packages may not install agent skills into this repo.
+permissions:
+  skills:
+    skills: false
+  tsdown:
+    skills: false
